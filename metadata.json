@@ -1,0 +1,7 @@
+{
+  "name": "ArikMtennis.com",
+  "description": "A sleek, modern landing page for a personal tennis coaching business. It features an Apple-inspired design with a smooth booking system that allows clients to select available dates and times from a calendar.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
